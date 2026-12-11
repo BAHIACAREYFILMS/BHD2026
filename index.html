@@ -1,87 +1,366 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bahía Carey Films | Proyectos BHD</title>
-  <style>
-    :root{--bg:#07111f;--panel:#0d1a2c;--gold:#c9a65a;--text:#f3f0e8;--muted:#c9d0d8;--line:rgba(201,166,90,.35)}
-    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at top right,#1e314d 0,#07111f 42%,#03070d 100%);color:var(--text);line-height:1.55}
-    header{min-height:78vh;display:flex;align-items:center;padding:64px 7vw;border-bottom:1px solid var(--line)}
-    .hero{max-width:1060px;margin:auto}.kicker{color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:13px;font-weight:700}.logo{font-size:18px;color:var(--muted);margin-top:18px;letter-spacing:.08em}.hero h1{font-size:clamp(42px,7vw,84px);line-height:.95;margin:26px 0 22px;font-weight:800;letter-spacing:-.04em}.hero p{max-width:900px;font-size:clamp(18px,2vw,24px);color:#e6e0d4}.date{margin-top:34px;color:var(--gold);font-weight:700}
-    section{padding:64px 7vw}.wrap{max-width:1120px;margin:auto}.intro{background:rgba(255,255,255,.025);border-bottom:1px solid var(--line)}h2{font-size:34px;margin:0 0 22px}.intro p{font-size:18px;color:var(--muted)}
-    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}.card{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.025));border:1px solid var(--line);border-radius:22px;padding:26px;min-height:420px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 20px 50px rgba(0,0,0,.22)}.num{color:var(--gold);font-size:13px;font-weight:800}.card h3{font-size:28px;line-height:1.05;margin:16px 0 12px}.tag{color:var(--gold);font-weight:700;margin-bottom:18px}.card p{color:var(--muted)}.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-block;text-decoration:none;color:#06101c;background:var(--gold);padding:12px 15px;border-radius:999px;font-weight:800}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
-    .closing{border-top:1px solid var(--line);background:#050a12}.closing .box{border-left:4px solid var(--gold);padding-left:24px;color:var(--muted);font-size:18px}.footer{padding:28px 7vw;color:#8f9aaa;font-size:13px;border-top:1px solid rgba(255,255,255,.08)}
-    @media(max-width:900px){.projects{grid-template-columns:1fr} header{min-height:auto}.card{min-height:auto}}
-  </style>
-</head>
-<body>
-  <header>
-    <div class="hero">
-      <div class="kicker">Presentación estratégica para Banco BHD</div>
-      <div class="logo">OMAR DE LA CRUZ · YVETTE MARICHAL · BAHÍA CAREY FILMS</div>
-      <h1>Historias dominicanas con raíz, industria y proyección internacional.</h1>
-      <p>Tres proyectos cinematográficos concebidos para fortalecer la industria audiovisual dominicana, promover nuestra cultura y generar valor reputacional, institucional y fiscal bajo el marco de la Ley 108-10.</p>
-      <div class="date">Reunión vía Teams · Banco BHD</div>
-    </div>
-  </header>
-
-  <section class="intro">
-    <div class="wrap">
-      <h2>Introducción</h2>
-      <p>Buenos días, Josefina, Nohelia y Raysa.</p>
-      <p>Antes que todo, deseamos expresar nuestro más sincero agradecimiento por la oportunidad de reunirnos con ustedes en el día de hoy.</p>
-      <p>Para Bahía Carey Films es un honor compartir este espacio con el Banco BHD, una institución que se ha distinguido por su liderazgo, su compromiso con el desarrollo nacional y su respaldo constante a iniciativas que generan valor económico, social y cultural para la República Dominicana.</p>
-      <p>La presentación de hoy tiene como propósito compartir tres proyectos cinematográficos que representan distintas miradas sobre nuestra identidad, nuestra sociedad y nuestro potencial creativo. Se trata de propuestas concebidas para fortalecer la industria audiovisual dominicana, promover la cultura nacional y proyectar historias con capacidad de conectar tanto con audiencias locales como internacionales.</p>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2>Proyectos a presentar</h2>
-      <div class="projects">
-        <article class="card">
-          <div>
-            <div class="num">01</div>
-            <h3>Dominicanidad: Diccionario Vivo</h3>
-            <div class="tag">Memoria · Música · Imaginación</div>
-            <p>Una trilogía cinematográfica inspirada en el patrimonio cultural dominicano, concebida para transformar la memoria, la música y la imaginación nacional en una experiencia audiovisual de alcance internacional.</p>
-          </div>
-          <div class="btns"><a class="btn" href="dominicanidad_diccionario_vivo.pdf" target="_blank">Ver deck</a></div>
-        </article>
-        <article class="card">
-          <div>
-            <div class="num">02</div>
-            <h3>Leo e Isabel</h3>
-            <div class="tag">Drama humano y territorial</div>
-            <p>Un drama ambientado en las montañas de Polo, Barahona, que explora temas universales como el arraigo, la pertenencia, la familia y la construcción de comunidad.</p>
-          </div>
-          <div class="btns"><a class="btn" href="leo_e_isabel.pdf" target="_blank">Ver deck</a></div>
-        </article>
-        <article class="card">
-          <div>
-            <div class="num">03</div>
-            <h3>Nebula</h3>
-            <div class="tag">Thriller urbano contemporáneo</div>
-            <p>Un thriller ambientado en Santo Domingo que aborda temas como la verdad, el poder, la migración y la supervivencia dentro de una narrativa de género con potencial comercial e internacional.</p>
-          </div>
-          <div class="btns"><a class="btn" href="nebula.pdf" target="_blank">Ver deck</a></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="closing">
-    <div class="wrap">
-      <h2>Visión común</h2>
-      <div class="box">
-        <p>Aunque son proyectos diferentes en tono, género y alcance, los tres comparten una visión común: contar historias dominicanas con estándares internacionales, contribuir al fortalecimiento de la industria cinematográfica nacional y generar un impacto cultural duradero.</p>
-        <p>Omar de la Cruz, Yvette Marichal y todo el equipo de Bahía Carey Films agradecen nuevamente la disposición del Banco BHD para conocer estas iniciativas y esperan que esta conversación permita identificar oportunidades de colaboración que continúen fortaleciendo el vínculo entre el sector financiero, la cultura y las industrias creativas de nuestro país.</p>
-        <p>Muchas gracias por su tiempo, su atención y su interés.</p>
-      </div>
-    </div>
-  </section>
-
-  <div class="footer">Bahía Carey Films · Presentación preparada para Banco BHD</div>
-</body>
-</html>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bahía Carey Films | Banco BHD</title><style>
+:root{color-scheme:dark;--gold:#d7bd83;--bg:#0a1420;--muted:#b8c4cf}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:#f5f2eb;font:16px/1.65 system-ui,sans-serif}a{color:inherit}nav{position:sticky;top:0;z-index:10;background:#0a1420f5;border-bottom:1px solid #ffffff24;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(4vw,16px);flex-wrap:wrap}nav a{text-decoration:none;font-size:13px}nav strong{letter-spacing:.12em;font-size:12px;color:var(--gold)}nav div{display:flex;gap:18px;flex-wrap:wrap}main{max-width:1200px;margin:auto;padding:0 24px}header{padding:90px 0 48px;background:radial-gradient(ellipse at top right,#20374c,transparent 65%)}.eyebrow{color:var(--gold);font-size:12px;text-transform:uppercase;letter-spacing:.13em}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.1}h1{font-size:clamp(42px,7vw,84px);margin:20px 0}h2{font-size:clamp(30px,4vw,48px);margin:12px 0}p{color:var(--muted)}.intro{max-width:850px;font-size:18px}.overview{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:35px 0}.tile{display:block;text-decoration:none;border:1px solid #ffffff26;background:#132333;border-radius:10px;overflow:hidden}.tile img{width:100%;display:block}.tile div{padding:20px}.tile strong{font-size:22px}.tile span{display:block;color:var(--gold)}.total{border-block:1px solid #ffffff26;padding:24px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.total strong{font-size:28px;color:var(--gold)}.project{padding:64px 0;border-bottom:1px solid #ffffff26}.heading{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}.budget{font-size:25px;color:var(--gold)}small{display:block;color:var(--muted);font-size:13px}.slides{display:grid;gap:30px}figure{margin:0;background:#101e2c;border:1px solid #ffffff20;border-radius:8px;overflow:hidden}figure img{width:100%;height:auto;display:block}figcaption{padding:8px 15px;display:flex;gap:20px;color:var(--muted);font-size:12px}details{flex:1}details p{white-space:pre-line;font-size:15px}summary{cursor:pointer}.top{display:inline-block;margin-top:24px;color:var(--gold)}footer{padding:48px 0 70px} @media(max-width:650px){.overview{grid-template-columns:1fr}header{padding-top:45px}nav{position:static}main{padding:0 14px}.project{padding:40px 0}}@media print{nav,.top,details{display:none}figure{break-inside:avoid}body{background:white;color:black}}
+</style><style>.planning{margin:48px 0;padding:28px;border:1px solid #ffffff26;border-radius:12px;background:#101e2c}.planning h3{color:var(--gold);font-size:24px;margin:30px 0 10px}.planning .links{display:flex;gap:12px;flex-wrap:wrap}.planning .links a{border:1px solid #d7bd8370;padding:8px 14px;border-radius:6px;text-decoration:none}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:12px;border-bottom:1px solid #ffffff20;vertical-align:top}th{color:var(--gold);background:#20374c}.months{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}.month{border:1px solid #ffffff26;padding:12px;border-radius:8px}.month h4{margin:0 0 10px;color:var(--gold)}.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.day{min-height:49px;background:#192b3d;padding:4px;font-size:12px;border-radius:3px}.day small{font-size:9px;line-height:1.2;overflow-wrap:anywhere;color:#fff}.day.active{background:#38546b}.day.rodaje{background:#35694f}.day.descanso{background:#65543a}.dow{text-align:center;font-size:10px;color:var(--muted)}@media(max-width:650px){.planning{padding:12px}.day{min-height:45px}}</style></head><body><nav><strong>BAHÍA CAREY FILMS</strong><div><a href="#inicio">Inicio</a><a href="#dominicanidad">Dominicanidad</a><a href="#leo">Leo e Isabel</a><a href="#planificacion">Planificación</a></div></nav><main><header id="inicio"><span class="eyebrow">Presentación ejecutiva · Banco BHD</span><h1>Historias dominicanas.<br>Visión internacional.</h1><div class="intro"><p><strong>Estimada Josefina Navarro, Nohelia Arias y Raysa Conde:</strong></p><p>Deseamos expresar nuestro más sincero agradecimiento por la oportunidad de compartir estas iniciativas con ustedes. Para Bahía Carey Films es un honor contar con el interés del Banco BHD en proyectos que generan valor cultural, social y económico para la República Dominicana.</p><p>Presentamos dos iniciativas que comprenden cuatro largometrajes, concebidos para fortalecer nuestra industria audiovisual, preservar nuestra identidad y proyectar historias dominicanas hacia audiencias internacionales.</p></div><div class="overview"><a class="tile" href="#dominicanidad"><img src="assets/dominicanidad-01.webp" alt="Portada Dominicanidad"><div><strong>Dominicanidad: Diccionario Vivo</strong><span>RD$179,000,000 · Explorar proyecto →</span></div></a><a class="tile" href="#leo"><img src="assets/leo-01.webp" alt="Portada Leo e Isabel"><div><strong>Leo e Isabel</strong><span>RD$75,000,000 · Explorar proyecto →</span></div></a></div><div class="total"><div><span class="eyebrow">Presupuesto global estimado</span><br>Dos iniciativas · Cuatro largometrajes</div><strong>RD$254,000,000</strong></div></header><section id="dominicanidad" class="project"><div class="heading"><div><span class="eyebrow">Trilogía cinematográfica · Memoria, música e imaginación</span><h2>Dominicanidad: Diccionario Vivo</h2></div><div class="budget">RD$ 179,000,000<small>Presupuesto estimado</small></div></div><div class="slides"><figure id="dominicanidad-1"><img src="assets/dominicanidad-01.webp" alt="Dominicanidad: Diccionario Vivo — página 1" loading="lazy" width="1632" height="918"><figcaption><span>01 / 14</span><details><summary>Leer texto de la lámina</summary><p>DOMINICANIDAD: DICCIONARIO VIVO
+Una trilogía cinematográfica inspirada en el archivo cultural de República Dominicana
+Memoria • Música • Imaginación
+Propuesta estratégica para inversión, coproducción y alianzas institucionales
+Bahía Carey Films</p></details></figcaption></figure><figure id="dominicanidad-2"><img src="assets/dominicanidad-02.webp" alt="Dominicanidad: Diccionario Vivo — página 2" loading="lazy" width="1632" height="918"><figcaption><span>02 / 14</span><details><summary>Leer texto de la lámina</summary><p>02
+La idea central
+Convertir un archivo cultural en una experiencia cinematográfica viva.
+No es una adaptación del diccionario.
+Es una traducción cinematográfica de 
+la memoria dominicana.
+Tres películas autónomas, unidas por una 
+misma pregunta: ¿cómo recuerda, suena e 
+imagina un país?
+BAHÍA CAREY FILMS
+DOMINICANIDAD: DICCIONARIO VIVO</p></details></figcaption></figure><figure id="dominicanidad-3"><img src="assets/dominicanidad-03.webp" alt="Dominicanidad: Diccionario Vivo — página 3" loading="lazy" width="1632" height="918"><figcaption><span>03 / 14</span><details><summary>Leer texto de la lámina</summary><p>03
+La propuesta
+Una propuesta cultural con vocación de industria, legado y circulación internacional.
+La dominicanidad vive un momento de expansión global.
+DIÁSPORA
+audiencias transnacionales con alta conexión emocional.
+MÚSICA
+un lenguaje dominicano ya insertado en la conversación global.
+MEMORIA
+necesidad de preservar patrimonio con lenguaje contemporáneo.
+CINE
+vehículo de prestigio, identidad país y circulación internacional.
+Una trilogía para transformar patrimonio en experiencia.
+BAHÍA CAREY FILMS
+DOMINICANIDAD: DICCIONARIO VIVO</p></details></figcaption></figure><figure id="dominicanidad-4"><img src="assets/dominicanidad-04.webp" alt="Dominicanidad: Diccionario Vivo — página 4" loading="lazy" width="1632" height="918"><figcaption><span>04 / 14</span><details><summary>Leer texto de la lámina</summary><p>04
+Arquitectura de la trilogía
+Tres entradas sensoriales a una misma identidad cultural.
+RECORDAR
+LA MEMORIA
+DE LA TIERRA
+Raíces, espiritualidad y folklore
+ESCUCHAR
+EL PAÍS
+QUE SUENA
+Música, barrio y diáspora
+IMAGINAR
+LOS QUE IMAGINARON
+LA NACIÓN
+Arte, literatura y pensamiento
+BAHÍA CAREY FILMS
+DOMINICANIDAD: DICCIONARIO VIVO</p></details></figcaption></figure><figure id="dominicanidad-5"><img src="assets/dominicanidad-05.webp" alt="Dominicanidad: Diccionario Vivo — página 5" loading="lazy" width="1632" height="918"><figcaption><span>05 / 14</span><details><summary>Leer texto de la lámina</summary><p>05
+El archivo como detonador
+El Diccionario Cultural Dominicano funciona como mapa, raíz y archivo emocional.
+Del registro cultural
+a la experiencia sensorial
+La propuesta no busca explicar la cultura 
+dominicana como una materia. Busca hacerla 
+respirar en pantalla mediante imagen, sonido, 
+cuerpo, territorio y memoria.
+ARCHIVO
+CINE
+EMOCIÓN
+LEGADO
+BAHÍA CAREY FILMS
+DOMINICANIDAD: DICCIONARIO VIVO</p></details></figcaption></figure><figure id="dominicanidad-6"><img src="assets/dominicanidad-06.webp" alt="Dominicanidad: Diccionario Vivo — página 6" loading="lazy" width="1632" height="918"><figcaption><span>06 / 14</span><details><summary>Leer texto de la lámina</summary><p>06
+PELÍCULA 1 / 100 MIN
+La memoria de la tierra
+Raíces, espiritualidad y folklore dominicano: herencia taína, 
+afrodominicanidad, religiosidad popular, carnaval, oralidad campesina 
+y ritualidad viva.
+TONO
+sensorial, telúrico, ritual.
+MOTOR VISUAL
+cuevas, tambores, máscaras, fuego, cuerpos y paisaje.
+PROMESA
+hacer visible la memoria profunda del país.
+BAHÍA CAREY FILMS
+DOMINICANIDAD: DICCIONARIO VIVO</p></details></figcaption></figure><figure id="dominicanidad-7"><img src="assets/dominicanidad-07.webp" alt="Dominicanidad: Diccionario Vivo — página 7" loading="lazy" width="1632" height="918"><figcaption><span>07 / 14</span><details><summary>Leer texto de la lámina</summary><p>07
+PELÍCULA 2 / 105 MIN
+El país que suena
+Música, barrio y diáspora: de los patios rurales y la radio popular a 
+Washington Heights, el dembow, las plataformas digitales y la 
+nostalgia migrante.
+TONO
+rítmico, urbano, migrante, eléctrico.
+MOTOR SONORO
+merengue, bachata, dembow, colmadones, cabinas y estudios.
+PROMESA
+la música como archivo emocional de la nación.
+BAHÍA CAREY FILMS
+DOMINICANIDAD: DICCIONARIO VIVO</p></details></figcaption></figure><figure id="dominicanidad-8"><img src="assets/dominicanidad-08.webp" alt="Dominicanidad: Diccionario Vivo — página 8" loading="lazy" width="1632" height="918"><figcaption><span>08 / 14</span><details><summary>Leer texto de la lámina</summary><p>08
+PELÍCULA 3 / 100 MIN
+Los que imaginaron la nación
+Arte, literatura, teatro y pensamiento dominicano: la nación como 
+territorio primero escrito, pintado, actuado y soñado.
+TONO
+poético, intelectual, contemplativo.
+MOTOR VISUAL
+textos que invaden la pantalla, pinturas que respiran, escenarios que recuerdan.
+PROMESA
+mostrar cómo la imaginación también construye país.
+BAHÍA CAREY FILMS
+DOMINICANIDAD: DICCIONARIO VIVO</p></details></figcaption></figure><figure id="dominicanidad-9"><img src="assets/dominicanidad-09.webp" alt="Dominicanidad: Diccionario Vivo — página 9" loading="lazy" width="1632" height="918"><figcaption><span>09 / 14</span><details><summary>Leer texto de la lámina</summary><p>09
+La visión ya tiene forma
+Una colección de largometrajes híbridos inspirados en el archivo cultural más importante de República Dominicana
+EL PAÍS QUE SUENA
+LOS QUE IMAGINARON LA NACIÓN
+BAHÍA CAREY FILMS
+DOMINICANIDAD: DICCIONARIO VIVO</p></details></figcaption></figure><figure id="dominicanidad-10"><img src="assets/dominicanidad-10.webp" alt="Dominicanidad: Diccionario Vivo — página 10" loading="lazy" width="1632" height="918"><figcaption><span>10 / 14</span><details><summary>Leer texto de la lámina</summary><p>10
+Escala de producción
+Presupuesto global estimado: RD$179 MM / aprox. US$2.98 MM.
+La memoria de la tierra
+RD$55.0 MM
+US$916.7 K
+El país que suena
+RD$70.0 MM
+US$1.17 MM
+Los que imaginaron la nación
+RD$54.0 MM
+US$900.0 K
+El diferencial del presupuesto se justifica por licencias musicales, archivo, rodajes internacionales, postproducción avanzada, 
+masterización y estrategia de festivales.
+BAHÍA CAREY FILMS
+DOMINICANIDAD: DICCIONARIO VIVO</p></details></figcaption></figure><figure id="dominicanidad-11"><img src="assets/dominicanidad-11.webp" alt="Dominicanidad: Diccionario Vivo — página 11" loading="lazy" width="1632" height="918"><figcaption><span>11 / 14</span><details><summary>Leer texto de la lámina</summary><p>11
+Estructura  
+Estructurado financieramente bajo el Artículo 34 de la Ley 108-10 de Fomento de la Actividad Cinematográfica Dominicana.
+1
+Inversión privada
+aporte estructurado al proyecto 
+cinematográfico.
+2
+Incentivo fiscal
+beneficio bajo Ley 108-10 de cine 
+dominicano.
+3
+Impacto reputacional
+asociación con patrimonio, cultura e 
+identidad país.
+4
+Ruta legal
+contratos, certificaciones, 
+calendario y soporte documental.
+BAHÍA CAREY FILMS
+DOMINICANIDAD: DICCIONARIO VIVO</p></details></figcaption></figure><figure id="dominicanidad-12"><img src="assets/dominicanidad-12.webp" alt="Dominicanidad: Diccionario Vivo — página 12" loading="lazy" width="1632" height="918"><figcaption><span>12 / 14</span><details><summary>Leer texto de la lámina</summary><p>12
+Valor para el aliado
+Una propuesta de identidad país. Produce memoria colectiva, prestigio y legado.
+LEGADO CULTURAL
+preservación y circulación de patrimonio dominicano.
+PRESTIGIO INSTITUCIONAL
+asociación con cine, identidad, educación y país.
+AUDIENCIAS AMPLIADAS
+República Dominicana, diáspora y circuitos internacionales.
+BAHÍA CAREY FILMS
+DOMINICANIDAD: DICCIONARIO VIVO
+Historias que preservan lo que somos y proyectan lo 
+que podemos ser.</p></details></figcaption></figure><figure id="dominicanidad-13"><img src="assets/dominicanidad-13.webp" alt="Dominicanidad: Diccionario Vivo — página 13" loading="lazy" width="1632" height="918"><figcaption><span>13 / 14</span><details><summary>Leer texto de la lámina</summary><p>13
+Equipo de producción
+La versión final debe vender tanto el proyecto como la capacidad de ejecutarlo.
+Omar de la Cruz
+Gerente general / experiencia institucional y audiovisual
+Yvette Marichal
+Producción / desarrollo creativo / estrategia
+Héctor Aníbal Estrella
+Dirección y escritura / visión cinematográfica
+Samuel Sierra
+Hilo conductor / puente generacional con el archivo
+La confianza se construye con visión + método + equipo.
+BAHÍA CAREY FILMS
+DOMINICANIDAD: DICCIONARIO VIVO</p></details></figcaption></figure><figure id="dominicanidad-14"><img src="assets/dominicanidad-14.webp" alt="Dominicanidad: Diccionario Vivo — página 14" loading="lazy" width="1632" height="918"><figcaption><span>14 / 14</span><details><summary>Leer texto de la lámina</summary><p>14</p></details></figcaption></figure></div><a class="top" href="#inicio">Volver al inicio ↑</a></section><section id="leo" class="project"><div class="heading"><div><span class="eyebrow">Drama territorial · Polo, Barahona</span><h2>Leo e Isabel</h2></div><div class="budget">RD$ 75,000,000<small>Presupuesto estimado</small></div></div><div class="slides"><figure id="leo-1"><img src="assets/leo-01.webp" alt="Leo e Isabel — página 1" loading="lazy" width="1632" height="918"><figcaption><span>01 / 12</span><details><summary>Leer texto de la lámina</summary><p>BAHÍA CAREY FILMS
+LEO e ISABEL
+01
+Drama internacional · 100 min · Español · República Dominicana</p></details></figcaption></figure><figure id="leo-2"><img src="assets/leo-02.webp" alt="Leo e Isabel — página 2" loading="lazy" width="1632" height="918"><figcaption><span>02 / 12</span><details><summary>Leer texto de la lámina</summary><p>BAHÍA CAREY FILMS
+LEO e ISABEL
+02
+La idea central
+Convertir una historia íntima en una experiencia emocional de territorio.
+No es solo una historia de amor.
+Es una película sobre la decisión de 
+pertenecer.
+Leo e Isabel plantea una pregunta simple y profundamente 
+contemporánea: ¿qué estamos dispuestos a cuidar cuando 
+el mundo nos invita a irnos?</p></details></figcaption></figure><figure id="leo-3"><img src="assets/leo-03.webp" alt="Leo e Isabel — página 3" loading="lazy" width="1632" height="918"><figcaption><span>03 / 12</span><details><summary>Leer texto de la lámina</summary><p>BAHÍA CAREY FILMS
+LEO e ISABEL
+03
+Ficha estratégica
+El proyecto en una lectura ejecutiva.
+FORMATO
+Largometraje cinematográfico
+GÉNERO
+Drama internacional / cine de autor emocional
+DURACIÓN
+100 minutos
+IDIOMA
+Español
+TERRITORIO
+Polo, Barahona · República Dominicana
+MODELO
+Ley 108-10 · Artículo 34
+Presupuesto estimado de producción
+Rodaje íntegro en las montañas de Polo, Barahona.
+RD$75,000,000</p></details></figcaption></figure><figure id="leo-4"><img src="assets/leo-04.webp" alt="Leo e Isabel — página 4" loading="lazy" width="1632" height="918"><figcaption><span>04 / 12</span><details><summary>Leer texto de la lámina</summary><p>BAHÍA CAREY FILMS
+LEO e ISABEL
+04
+El mundo de la película
+Polo, Barahona como territorio emocional.
+La montaña no funciona como 
+postal: funciona como presencia 
+viva.
+Lluvia, neblina, cocinas, caminos húmedos, música y silencio.
+La Lomita como centro comunitario: comida, cuidado y 
+pertenencia.
+El Madrigal como símbolo del turismo corporativo que transforma el 
+pueblo.
+La naturaleza observa, contiene y presiona las decisiones íntimas.</p></details></figcaption></figure><figure id="leo-5"><img src="assets/leo-05.webp" alt="Leo e Isabel — página 5" loading="lazy" width="1632" height="918"><figcaption><span>05 / 12</span><details><summary>Leer texto de la lámina</summary><p>BAHÍA CAREY FILMS
+LEO e ISABEL
+05
+Sinopsis ejecutiva
+Una pareja reencontrada ante un pueblo que empieza a cambiar.
+Isabel vive en Polo, Barahona, donde sostiene con su hermana Lola 
+la cocina comunitaria La Lomita. Embarazada de su primer hijo, 
+convive con la ausencia de Leo, de quien se separó meses atrás por 
+heridas no resueltas.
+Siete meses después, Leo regresa a tocar música en El Madrigal, un 
+eco hotel recién adquirido por Marriott. El nuevo modelo turístico 
+altera el equilibrio del pueblo y obliga a Isabel y Leo a decidir si 
+rompen sus patrones y construyen juntos una vida basada en el 
+cuidado, la permanencia y la pertenencia.
+La pregunta dramática
+¿Puede el amor 
+convertirse en una forma 
+de arraigo cuando todo 
+alrededor empuja hacia 
+la partida?</p></details></figcaption></figure><figure id="leo-6"><img src="assets/leo-06.webp" alt="Leo e Isabel — página 6" loading="lazy" width="1632" height="918"><figcaption><span>06 / 12</span><details><summary>Leer texto de la lámina</summary><p>BAHÍA CAREY FILMS
+LEO e ISABEL
+06
+Personajes y fuerzas dramáticas
+La historia se mueve entre lo íntimo, lo comunitario y lo económico.
+01
+ISABEL
+Sostiene La Lomita, su embarazo y la vida 
+comunitaria. Su arco no es “esperar” a Leo: es 
+elegir su propio centro.
+02
+LEO
+Músico que vuelve al territorio que dejó atrás. 
+Debe decidir si su talento será escape o 
+pertenencia.
+03
+LOLA / LA COMUNIDAD
+La red afectiva que revela lo que el pueblo puede 
+perder cuando la economía cambia de manos.
+Fuerza externa
+El Madrigal / Marriott
+No es un villano convencional. Es una presión silenciosa: 
+precios, empleo, promesas de progreso y desplazamiento 
+cultural.
+Conflicto emocional
+Quedarse sin repetirse
+La película no pregunta si deben volver al pasado, sino si 
+pueden construir una nueva forma de presencia.</p></details></figcaption></figure><figure id="leo-7"><img src="assets/leo-07.webp" alt="Leo e Isabel — página 7" loading="lazy" width="1632" height="918"><figcaption><span>07 / 12</span><details><summary>Leer texto de la lámina</summary><p>BAHÍA CAREY FILMS
+LEO e ISABEL
+07
+Tono visual y sensorial
+Realismo emocional, naturalismo visual y sensibilidad poética.
+El espectador no mira Polo desde 
+afuera: lo habita.
+Luz natural, interiores habitados y atmósferas húmedas.
+La cocina como espacio dramático: alimento, cuidado, conversación y 
+memoria.
+La música de Leo como puente emocional, no como ornamento.
+La montaña como respiración: neblina, lluvia, caminos, silencio.</p></details></figcaption></figure><figure id="leo-8"><img src="assets/leo-08.webp" alt="Leo e Isabel — página 8" loading="lazy" width="1632" height="918"><figcaption><span>08 / 12</span><details><summary>Leer texto de la lámina</summary><p>BAHÍA CAREY FILMS
+LEO e ISABEL
+08
+Estructura narrativa
+Tres actos: regreso, transformación, quedarse.
+01
+ACTO I · EL REGRESO
+La Lomita abre sus puertas. Leo 
+vuelve al pueblo y a El Madrigal. 
+Isabel y Leo se reencuentran: la 
+tensión no está resuelta, pero el 
+pasado sigue vivo.
+02
+ACTO II · LA TRANSFORMACIÓN
+El pueblo cambia: nuevas 
+inversiones, más turistas, precios 
+más altos, nuevas oportunidades y 
+nuevas pérdidas. Isabel y Leo 
+enfrentan su miedo.
+03
+ACTO III · QUEDARSE
+Leo rechaza la salida fácil. Isabel 
+elige su camino. La comunidad sigue 
+reunida. La vida continúa: no porque 
+sea fácil, sino porque es real.
+La estructura evita el melodrama y privilegia decisiones pequeñas, profundas y acumulativas.</p></details></figcaption></figure><figure id="leo-9"><img src="assets/leo-09.webp" alt="Leo e Isabel — página 9" loading="lazy" width="1632" height="918"><figcaption><span>09 / 12</span><details><summary>Leer texto de la lámina</summary><p>BAHÍA CAREY FILMS
+LEO e ISABEL
+09
+Diferenciadores del proyecto
+Una película dominicana con sensibilidad universal.
+Polo, Barahona: territorio poco explorado dentro del cine dominicano 
+contemporáneo.
+Temas actuales: turismo corporativo, desplazamiento silencioso y 
+pérdida del arraigo cultural.
+Personajes complejos, humanos y alejados del melodrama tradicional.
+Cine íntimo, contemplativo y atmosférico con vocación internacional.
+Historia emocionalmente dominicana, comprensible para audiencias 
+globales.
+“Algunas personas 
+viajan por el mundo 
+buscando su destino. 
+Otras descubren que el 
+verdadero hogar 
+siempre estuvo en quien 
+decidió quedarse.”</p></details></figcaption></figure><figure id="leo-10"><img src="assets/leo-10.webp" alt="Leo e Isabel — página 10" loading="lazy" width="1632" height="918"><figcaption><span>10 / 12</span><details><summary>Leer texto de la lámina</summary><p>BAHÍA CAREY FILMS
+LEO e ISABEL
+10
+Posicionamiento y recorrido
+Cine de autor emocional con valor territorial y cultural.
+01
+FESTIVALES
+Perfil natural para festivales internacionales de 
+cine de autor, secciones latinoamericanas, 
+muestras caribeñas y circuitos culturales.
+02
+PLATAFORMAS PREMIUM
+Historia íntima, local y universal: compatible con 
+audiencias que buscan cine sensible, atmosférico 
+y humano.
+03
+CIRCUITOS CULTURALES
+Potencial de circulación en universidades, 
+centros culturales, muestras de turismo 
+sostenible y conversaciones sobre territorio.
+Lectura estratégica
+Leo e Isabel puede ocupar un espacio que el cine dominicano aún explora 
+poco: el drama territorial íntimo, con belleza natural, crítica 
+contemporánea y emoción contenida.</p></details></figcaption></figure><figure id="leo-11"><img src="assets/leo-11.webp" alt="Leo e Isabel — página 11" loading="lazy" width="1632" height="918"><figcaption><span>11 / 12</span><details><summary>Leer texto de la lámina</summary><p>BAHÍA CAREY FILMS
+LEO e ISABEL
+11
+Presupuesto y modelo financiero
+Producción dominicana estructurada bajo Ley 108-10, Artículo 34.
+Presupuesto aproximado de producción
+Rodaje íntegro en Polo, Barahona.
+Diseño de producción basado en espacios reales y 
+atmósferas naturales.
+Fotografía de luz natural y construcción sensorial del 
+territorio.
+Postproducción, materiales, estrategia de festivales y 
+distribución.
+01
+ARTÍCULO 34
+Estructura de inversión privada mediante incentivos fiscales del 
+cine dominicano.
+02
+VALOR REPUTACIONAL
+Proyecto de identidad territorial, sostenibilidad cultural y 
+proyección internacional.
+03
+GESTIÓN DE RIESGO
+Escala contenida, territorio definido y propuesta de producción 
+basada en recursos reales.
+RD$75,000,000</p></details></figcaption></figure><figure id="leo-12"><img src="assets/leo-12.webp" alt="Leo e Isabel — página 12" loading="lazy" width="1632" height="918"><figcaption><span>12 / 12</span><details><summary>Leer texto de la lámina</summary><p>BAHÍA CAREY FILMS
+LEO e ISABEL
+12
+LEO e ISABEL
+Una película sobre la 
+valentía de quedarse.
+Historias dominicanas con raíz, sensibilidad universal y 
+recorrido internacional.</p></details></figcaption></figure></div><a class="top" href="#inicio">Volver al inicio ↑</a></section><section class="planning" id="planificacion"><span class="eyebrow">Leo e Isabel · Plan de producción</span><h2>Planificación y ejecución</h2><p>Calendario previsto según LEO_E_ISABEL_MAESTRO, consultado el 11 de diciembre de 2026.</p><div class="links"><a href="#auges">AUGES</a><a href="#cronograma">Cronograma</a><a href="#calendario">Calendario</a></div><h3 id="auges">AUGES · Calendario general</h3><div class="tablewrap"><table><thead><tr><th>Etapa</th><th>Período</th></tr></thead><tbody><tr><td>Envío al inversor</td><td>15 noviembre 2026</td></tr><tr><td>Scouting</td><td>9–10 diciembre 2026</td></tr><tr><td>Confirmaciones de inversionistas</td><td>1 enero – 1 febrero 2027</td></tr><tr><td>Contratos con inversionistas</td><td>febrero – marzo 2027</td></tr><tr><td>Desembolso</td><td>marzo 2027</td></tr><tr><td>Contratos del personal</td><td>abril 2027</td></tr><tr><td>Contrataciones y cierre administrativo</td><td>3–28 mayo 2027</td></tr><tr><td>Permisos y seguimiento administrativo</td><td>24 mayo – 18 junio 2027</td></tr><tr><td>Preproducción oficial</td><td>21 junio – 10 julio 2027</td></tr><tr><td>Rodaje</td><td>13 julio – 8 agosto 2027</td></tr><tr><td>Total de rodaje</td><td>24 jornadas / 4 semanas</td></tr></tbody></table></div><h4>Scouting y preparación</h4><p>Recorrido de locaciones en Polo y Barahona; evaluación de accesos, energía y agua; contactos con propietarios, ayuntamiento y comunidad; registro fotográfico y sonoro; hospedaje, transporte y necesidades de animales.</p><h4>Permisos y preproducción oficial</h4><div class="tablewrap"><table><thead><tr><th>Semana</th><th>Fechas</th><th>Actividades</th></tr></thead><tbody><tr><td>Previa</td><td>24 mayo – 4 junio</td><td>Permisos: ayuntamiento, Medio Ambiente, bomberos, CONANI, DGCINE</td></tr><tr><td>Semana 1</td><td>21–26 junio</td><td>Reuniones técnicas, casting definitivo, construcción de La Lomita, vestuario y prótesis</td></tr><tr><td>Semana 2</td><td>28 junio – 3 julio</td><td>Ensayos con Kevin Kittle; pruebas de cámara, lluvia y fuego</td></tr><tr><td>Semana 3</td><td>5–10 julio</td><td>Ensayos finales, scouting técnico, logística y transporte</td></tr><tr><td>Traslado</td><td>11–12 julio</td><td>Traslado e instalación en Polo, Barahona</td></tr></tbody></table></div><h4>Rodaje</h4><div class="tablewrap"><table><thead><tr><th>Semana</th><th>Fechas</th><th>Jornadas</th></tr></thead><tbody><tr><td>1</td><td>13–18 julio</td><td>1–6</td></tr><tr><td>2</td><td>20–25 julio</td><td>7–12</td></tr><tr><td>3</td><td>27 julio – 1 agosto</td><td>13–18</td></tr><tr><td>4</td><td>3–8 agosto</td><td>19–24</td></tr></tbody></table></div><p>Seis jornadas por semana, de martes a domingo. Lunes libres en Polo.</p><h3 id="cronograma">Cronograma de ejecución</h3><div class="tablewrap"><table><thead><tr><th>Etapa</th><th>Inicio</th><th>Fin</th><th>Días calendario</th><th>Actividades clave</th><th>Responsable</th><th>Entregable / hito</th></tr></thead><tbody><tr><td>Desarrollo</td><td>19/10/2026</td><td>15/11/2026</td><td>28</td><td>Guion final, presupuesto, plan financiero y paquete para el inversor</td><td>Producción ejecutiva</td><td>Proyecto enviado al inversor</td></tr><tr><td>Soft preproducción</td><td>09/12/2026</td><td>10/12/2026</td><td>2</td><td>Scouting en Polo y Barahona</td><td>Dirección producción</td><td>Casting y locaciones preseleccionados</td></tr><tr><td>Confirmación de inversionistas</td><td>01/01/2027</td><td>01/02/2027</td><td>32</td><td>Confirmaciones de inversionistas</td><td>Producción ejecutiva</td><td>Inversión confirmada</td></tr><tr><td>Contratos con inversionistas</td><td>01/02/2027</td><td>31/03/2027</td><td>59</td><td>Negociación y firma</td><td>Producción ejecutiva</td><td>Contratos firmados</td></tr><tr><td>Desembolso de la inversión</td><td>01/03/2027</td><td>31/03/2027</td><td>31</td><td>Desembolso de fondos</td><td>Producción ejecutiva</td><td>Fondos recibidos</td></tr><tr><td>Contratos del personal y gestiones adicionales</td><td>01/04/2027</td><td>30/04/2027</td><td>30</td><td>Contratos y gestiones</td><td>Producción ejecutiva</td><td>Contratos del personal firmados</td></tr><tr><td>Contrataciones y cierre administrativo</td><td>03/05/2027</td><td>28/05/2027</td><td>26</td><td>Contratación de equipo técnico y reparto</td><td>Producción ejecutiva</td><td>Contratos firmados</td></tr><tr><td>Seguimiento administrativo</td><td>31/05/2027</td><td>18/06/2027</td><td>19</td><td>Contratos, pagos, cotizaciones y documentación</td><td>Coordinación producción</td><td>Expedientes al día</td></tr><tr><td>Permisos y autorizaciones</td><td>24/05/2027</td><td>04/06/2027</td><td>12</td><td>Permisos de locaciones, vías públicas, Medio Ambiente, bomberos, CONANI y DGCINE</td><td>Gerencia locaciones</td><td>Permisos aprobados</td></tr><tr><td>Preproducción oficial</td><td>21/06/2027</td><td>10/07/2027</td><td>20</td><td>Pruebas de cámara, vestuario, maquillaje y prótesis; ensayos; desglose final</td><td>Jefes de departamento</td><td>Plan de rodaje en firme</td></tr><tr><td>Rodaje principal</td><td>13/07/2027</td><td>08/08/2027</td><td>27</td><td>24 jornadas, 167 escenas, respaldo diario</td><td>Dirección / 1er AD</td><td>Material rodado respaldado</td></tr><tr><td>Cierre de rodaje</td><td>09/08/2027</td><td>14/08/2027</td><td>6</td><td>Devolución de equipos, inventarios, pagos</td><td>Coordinación producción</td><td>Cierre administrativo</td></tr><tr><td>Postproducción</td><td>15/08/2027</td><td>23/11/2027</td><td>101</td><td>Edición, sonido, música, VFX, colorización y subtítulos</td><td>Postproducción</td><td>Corte final aprobado</td></tr><tr><td>Entregables</td><td>02/03/2028</td><td>01/04/2028</td><td>31</td><td>DCP, másteres, créditos, documentación legal y copias finales</td><td>Postproducción</td><td>DCP y másteres entregados</td></tr><tr><td>Distribución</td><td>07/12/2028</td><td>03/01/2029</td><td>28</td><td>Festivales, promoción, ventas y lanzamiento</td><td>Distribución</td><td>Estreno / ventas</td></tr></tbody></table></div><p>Duración total indicada en la hoja: 808 días (115.4 semanas). Ventanas de espera previstas: 24 noviembre 2027 – 1 marzo 2028 y 2 abril – 6 diciembre 2028.</p><h3 id="calendario">Calendario de producción · 2026–2027</h3><div class="months"><div class="month"><h4>Noviembre 2026</h4><div class="days"><div class="dow">DOM</div><div class="dow">LUN</div><div class="dow">MAR</div><div class="dow">MIÉ</div><div class="dow">JUE</div><div class="dow">VIE</div><div class="dow">SÁB</div><div class="day">1<small></small></div><div class="day">2<small></small></div><div class="day">3<small></small></div><div class="day">4<small></small></div><div class="day">5<small></small></div><div class="day">6<small></small></div><div class="day">7<small></small></div><div class="day">8<small></small></div><div class="day">9<small></small></div><div class="day">10<small></small></div><div class="day">11<small></small></div><div class="day">12<small></small></div><div class="day">13<small></small></div><div class="day">14<small></small></div><div class="day active">15<small>Envío inversor</small></div><div class="day">16<small></small></div><div class="day">17<small></small></div><div class="day">18<small></small></div><div class="day">19<small></small></div><div class="day">20<small></small></div><div class="day">21<small></small></div><div class="day">22<small></small></div><div class="day">23<small></small></div><div class="day">24<small></small></div><div class="day">25<small></small></div><div class="day">26<small></small></div><div class="day">27<small></small></div><div class="day">28<small></small></div><div class="day">29<small></small></div><div class="day">30<small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div></div></div><div class="month"><h4>Diciembre 2026</h4><div class="days"><div class="dow">DOM</div><div class="dow">LUN</div><div class="dow">MAR</div><div class="dow">MIÉ</div><div class="dow">JUE</div><div class="dow">VIE</div><div class="dow">SÁB</div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day">1<small></small></div><div class="day">2<small></small></div><div class="day">3<small></small></div><div class="day">4<small></small></div><div class="day">5<small></small></div><div class="day">6<small></small></div><div class="day">7<small></small></div><div class="day">8<small></small></div><div class="day active">9<small>Scouting</small></div><div class="day active">10<small>Scouting</small></div><div class="day">11<small></small></div><div class="day">12<small></small></div><div class="day">13<small></small></div><div class="day">14<small></small></div><div class="day">15<small></small></div><div class="day">16<small></small></div><div class="day">17<small></small></div><div class="day">18<small></small></div><div class="day">19<small></small></div><div class="day">20<small></small></div><div class="day">21<small></small></div><div class="day">22<small></small></div><div class="day">23<small></small></div><div class="day">24<small></small></div><div class="day">25<small></small></div><div class="day">26<small></small></div><div class="day">27<small></small></div><div class="day">28<small></small></div><div class="day">29<small></small></div><div class="day">30<small></small></div><div class="day">31<small></small></div><div class="day"><small></small></div><div class="day"><small></small></div></div></div><div class="month"><h4>Enero 2027</h4><div class="days"><div class="dow">DOM</div><div class="dow">LUN</div><div class="dow">MAR</div><div class="dow">MIÉ</div><div class="dow">JUE</div><div class="dow">VIE</div><div class="dow">SÁB</div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day active">1<small>Confirmación inversión</small></div><div class="day active">2<small>Confirmación inversión</small></div><div class="day active">3<small>Confirmación inversión</small></div><div class="day active">4<small>Confirmación inversión</small></div><div class="day active">5<small>Confirmación inversión</small></div><div class="day active">6<small>Confirmación inversión</small></div><div class="day active">7<small>Confirmación inversión</small></div><div class="day active">8<small>Confirmación inversión</small></div><div class="day active">9<small>Confirmación inversión</small></div><div class="day active">10<small>Confirmación inversión</small></div><div class="day active">11<small>Confirmación inversión</small></div><div class="day active">12<small>Confirmación inversión</small></div><div class="day active">13<small>Confirmación inversión</small></div><div class="day active">14<small>Confirmación inversión</small></div><div class="day active">15<small>Confirmación inversión</small></div><div class="day active">16<small>Confirmación inversión</small></div><div class="day active">17<small>Confirmación inversión</small></div><div class="day active">18<small>Confirmación inversión</small></div><div class="day active">19<small>Confirmación inversión</small></div><div class="day active">20<small>Confirmación inversión</small></div><div class="day active">21<small>Confirmación inversión</small></div><div class="day active">22<small>Confirmación inversión</small></div><div class="day active">23<small>Confirmación inversión</small></div><div class="day active">24<small>Confirmación inversión</small></div><div class="day active">25<small>Confirmación inversión</small></div><div class="day active">26<small>Confirmación inversión</small></div><div class="day active">27<small>Confirmación inversión</small></div><div class="day active">28<small>Confirmación inversión</small></div><div class="day active">29<small>Confirmación inversión</small></div><div class="day active">30<small>Confirmación inversión</small></div><div class="day active">31<small>Confirmación inversión</small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div></div></div><div class="month"><h4>Febrero 2027</h4><div class="days"><div class="dow">DOM</div><div class="dow">LUN</div><div class="dow">MAR</div><div class="dow">MIÉ</div><div class="dow">JUE</div><div class="dow">VIE</div><div class="dow">SÁB</div><div class="day"><small></small></div><div class="day active">1<small>Confirmación inversión</small></div><div class="day active">2<small>Contratos inversión</small></div><div class="day active">3<small>Contratos inversión</small></div><div class="day active">4<small>Contratos inversión</small></div><div class="day active">5<small>Contratos inversión</small></div><div class="day active">6<small>Contratos inversión</small></div><div class="day active">7<small>Contratos inversión</small></div><div class="day active">8<small>Contratos inversión</small></div><div class="day active">9<small>Contratos inversión</small></div><div class="day active">10<small>Contratos inversión</small></div><div class="day active">11<small>Contratos inversión</small></div><div class="day active">12<small>Contratos inversión</small></div><div class="day active">13<small>Contratos inversión</small></div><div class="day active">14<small>Contratos inversión</small></div><div class="day active">15<small>Contratos inversión</small></div><div class="day active">16<small>Contratos inversión</small></div><div class="day active">17<small>Contratos inversión</small></div><div class="day active">18<small>Contratos inversión</small></div><div class="day active">19<small>Contratos inversión</small></div><div class="day active">20<small>Contratos inversión</small></div><div class="day active">21<small>Contratos inversión</small></div><div class="day active">22<small>Contratos inversión</small></div><div class="day active">23<small>Contratos inversión</small></div><div class="day active">24<small>Contratos inversión</small></div><div class="day active">25<small>Contratos inversión</small></div><div class="day active">26<small>Contratos inversión</small></div><div class="day active">27<small>Contratos inversión</small></div><div class="day active">28<small>Contratos inversión</small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div></div></div><div class="month"><h4>Marzo 2027</h4><div class="days"><div class="dow">DOM</div><div class="dow">LUN</div><div class="dow">MAR</div><div class="dow">MIÉ</div><div class="dow">JUE</div><div class="dow">VIE</div><div class="dow">SÁB</div><div class="day"><small></small></div><div class="day active">1<small>Desembolso</small></div><div class="day active">2<small>Desembolso</small></div><div class="day active">3<small>Desembolso</small></div><div class="day active">4<small>Desembolso</small></div><div class="day active">5<small>Desembolso</small></div><div class="day active">6<small>Desembolso</small></div><div class="day active">7<small>Desembolso</small></div><div class="day active">8<small>Desembolso</small></div><div class="day active">9<small>Desembolso</small></div><div class="day active">10<small>Desembolso</small></div><div class="day active">11<small>Desembolso</small></div><div class="day active">12<small>Desembolso</small></div><div class="day active">13<small>Desembolso</small></div><div class="day active">14<small>Desembolso</small></div><div class="day active">15<small>Desembolso</small></div><div class="day active">16<small>Desembolso</small></div><div class="day active">17<small>Desembolso</small></div><div class="day active">18<small>Desembolso</small></div><div class="day active">19<small>Desembolso</small></div><div class="day active">20<small>Desembolso</small></div><div class="day active">21<small>Desembolso</small></div><div class="day active">22<small>Desembolso</small></div><div class="day active">23<small>Desembolso</small></div><div class="day active">24<small>Desembolso</small></div><div class="day active">25<small>Desembolso</small></div><div class="day active">26<small>Desembolso</small></div><div class="day active">27<small>Desembolso</small></div><div class="day active">28<small>Desembolso</small></div><div class="day active">29<small>Desembolso</small></div><div class="day active">30<small>Desembolso</small></div><div class="day active">31<small>Desembolso</small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div></div></div><div class="month"><h4>Abril 2027</h4><div class="days"><div class="dow">DOM</div><div class="dow">LUN</div><div class="dow">MAR</div><div class="dow">MIÉ</div><div class="dow">JUE</div><div class="dow">VIE</div><div class="dow">SÁB</div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day active">1<small>Contratos personal</small></div><div class="day active">2<small>Contratos personal</small></div><div class="day active">3<small>Contratos personal</small></div><div class="day active">4<small>Contratos personal</small></div><div class="day active">5<small>Contratos personal</small></div><div class="day active">6<small>Contratos personal</small></div><div class="day active">7<small>Contratos personal</small></div><div class="day active">8<small>Contratos personal</small></div><div class="day active">9<small>Contratos personal</small></div><div class="day active">10<small>Contratos personal</small></div><div class="day active">11<small>Contratos personal</small></div><div class="day active">12<small>Contratos personal</small></div><div class="day active">13<small>Contratos personal</small></div><div class="day active">14<small>Contratos personal</small></div><div class="day active">15<small>Contratos personal</small></div><div class="day active">16<small>Contratos personal</small></div><div class="day active">17<small>Contratos personal</small></div><div class="day active">18<small>Contratos personal</small></div><div class="day active">19<small>Contratos personal</small></div><div class="day active">20<small>Contratos personal</small></div><div class="day active">21<small>Contratos personal</small></div><div class="day active">22<small>Contratos personal</small></div><div class="day active">23<small>Contratos personal</small></div><div class="day active">24<small>Contratos personal</small></div><div class="day active">25<small>Contratos personal</small></div><div class="day active">26<small>Contratos personal</small></div><div class="day active">27<small>Contratos personal</small></div><div class="day active">28<small>Contratos personal</small></div><div class="day active">29<small>Contratos personal</small></div><div class="day active">30<small>Contratos personal</small></div><div class="day"><small></small></div></div></div><div class="month"><h4>Mayo 2027</h4><div class="days"><div class="dow">DOM</div><div class="dow">LUN</div><div class="dow">MAR</div><div class="dow">MIÉ</div><div class="dow">JUE</div><div class="dow">VIE</div><div class="dow">SÁB</div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day">1<small></small></div><div class="day">2<small></small></div><div class="day active">3<small>Contrataciones</small></div><div class="day active">4<small>Contrataciones</small></div><div class="day active">5<small>Contrataciones</small></div><div class="day active">6<small>Contrataciones</small></div><div class="day active">7<small>Contrataciones</small></div><div class="day active">8<small>Contrataciones</small></div><div class="day active">9<small>Contrataciones</small></div><div class="day active">10<small>Contrataciones</small></div><div class="day active">11<small>Contrataciones</small></div><div class="day active">12<small>Contrataciones</small></div><div class="day active">13<small>Contrataciones</small></div><div class="day active">14<small>Contrataciones</small></div><div class="day active">15<small>Contrataciones</small></div><div class="day active">16<small>Contrataciones</small></div><div class="day active">17<small>Contrataciones</small></div><div class="day active">18<small>Contrataciones</small></div><div class="day active">19<small>Contrataciones</small></div><div class="day active">20<small>Contrataciones</small></div><div class="day active">21<small>Contrataciones</small></div><div class="day active">22<small>Contrataciones</small></div><div class="day active">23<small>Contrataciones</small></div><div class="day active">24<small>Permisos</small></div><div class="day active">25<small>Permisos</small></div><div class="day active">26<small>Permisos</small></div><div class="day active">27<small>Permisos</small></div><div class="day active">28<small>Permisos</small></div><div class="day active">29<small>Permisos</small></div><div class="day active">30<small>Permisos</small></div><div class="day active">31<small>Seguimiento</small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div></div></div><div class="month"><h4>Junio 2027</h4><div class="days"><div class="dow">DOM</div><div class="dow">LUN</div><div class="dow">MAR</div><div class="dow">MIÉ</div><div class="dow">JUE</div><div class="dow">VIE</div><div class="dow">SÁB</div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day active">1<small>Seguimiento</small></div><div class="day active">2<small>Seguimiento</small></div><div class="day active">3<small>Seguimiento</small></div><div class="day active">4<small>Seguimiento</small></div><div class="day active">5<small>Seguimiento</small></div><div class="day active">6<small>Seguimiento</small></div><div class="day active">7<small>Seguimiento</small></div><div class="day active">8<small>Seguimiento</small></div><div class="day active">9<small>Seguimiento</small></div><div class="day active">10<small>Seguimiento</small></div><div class="day active">11<small>Seguimiento</small></div><div class="day active">12<small>Seguimiento</small></div><div class="day active">13<small>Seguimiento</small></div><div class="day active">14<small>Seguimiento</small></div><div class="day active">15<small>Seguimiento</small></div><div class="day active">16<small>Seguimiento</small></div><div class="day active">17<small>Seguimiento</small></div><div class="day active">18<small>Seguimiento</small></div><div class="day">19<small></small></div><div class="day">20<small></small></div><div class="day active">21<small>Preproducción</small></div><div class="day active">22<small>Preproducción</small></div><div class="day active">23<small>Preproducción</small></div><div class="day active">24<small>Preproducción</small></div><div class="day active">25<small>Preproducción</small></div><div class="day active">26<small>Preproducción</small></div><div class="day active">27<small>Preproducción</small></div><div class="day active">28<small>Preproducción</small></div><div class="day active">29<small>Preproducción</small></div><div class="day active">30<small>Preproducción</small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div></div></div><div class="month"><h4>Julio 2027</h4><div class="days"><div class="dow">DOM</div><div class="dow">LUN</div><div class="dow">MAR</div><div class="dow">MIÉ</div><div class="dow">JUE</div><div class="dow">VIE</div><div class="dow">SÁB</div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day active">1<small>Preproducción</small></div><div class="day active">2<small>Preproducción</small></div><div class="day active">3<small>Preproducción</small></div><div class="day active">4<small>Preproducción</small></div><div class="day active">5<small>Preproducción</small></div><div class="day active">6<small>Preproducción</small></div><div class="day active">7<small>Preproducción</small></div><div class="day active">8<small>Preproducción</small></div><div class="day active">9<small>Preproducción</small></div><div class="day active">10<small>Preproducción</small></div><div class="day active">11<small>Traslado</small></div><div class="day active">12<small>Traslado</small></div><div class="day active rodaje">13<small>Rodaje</small></div><div class="day active rodaje">14<small>Rodaje</small></div><div class="day active rodaje">15<small>Rodaje</small></div><div class="day active rodaje">16<small>Rodaje</small></div><div class="day active rodaje">17<small>Rodaje</small></div><div class="day active rodaje">18<small>Rodaje</small></div><div class="day active descanso">19<small>Descanso</small></div><div class="day active rodaje">20<small>Rodaje</small></div><div class="day active rodaje">21<small>Rodaje</small></div><div class="day active rodaje">22<small>Rodaje</small></div><div class="day active rodaje">23<small>Rodaje</small></div><div class="day active rodaje">24<small>Rodaje</small></div><div class="day active rodaje">25<small>Rodaje</small></div><div class="day active descanso">26<small>Descanso</small></div><div class="day active rodaje">27<small>Rodaje</small></div><div class="day active rodaje">28<small>Rodaje</small></div><div class="day active rodaje">29<small>Rodaje</small></div><div class="day active rodaje">30<small>Rodaje</small></div><div class="day active rodaje">31<small>Rodaje</small></div></div></div><div class="month"><h4>Agosto 2027</h4><div class="days"><div class="dow">DOM</div><div class="dow">LUN</div><div class="dow">MAR</div><div class="dow">MIÉ</div><div class="dow">JUE</div><div class="dow">VIE</div><div class="dow">SÁB</div><div class="day active rodaje">1<small>Rodaje</small></div><div class="day active descanso">2<small>Descanso</small></div><div class="day active rodaje">3<small>Rodaje</small></div><div class="day active rodaje">4<small>Rodaje</small></div><div class="day active rodaje">5<small>Rodaje</small></div><div class="day active rodaje">6<small>Rodaje</small></div><div class="day active rodaje">7<small>Rodaje</small></div><div class="day active rodaje">8<small>Rodaje</small></div><div class="day active">9<small>Cierre</small></div><div class="day active">10<small>Cierre</small></div><div class="day active">11<small>Cierre</small></div><div class="day active">12<small>Cierre</small></div><div class="day active">13<small>Cierre</small></div><div class="day active">14<small>Cierre</small></div><div class="day">15<small></small></div><div class="day">16<small></small></div><div class="day">17<small></small></div><div class="day">18<small></small></div><div class="day">19<small></small></div><div class="day">20<small></small></div><div class="day">21<small></small></div><div class="day">22<small></small></div><div class="day">23<small></small></div><div class="day">24<small></small></div><div class="day">25<small></small></div><div class="day">26<small></small></div><div class="day">27<small></small></div><div class="day">28<small></small></div><div class="day">29<small></small></div><div class="day">30<small></small></div><div class="day">31<small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div><div class="day"><small></small></div></div></div></div><p>Fuente: pestañas AUGES, CRONOGRAMA_EJECUCION y CALENDARIO. Selección ejecutiva de actividades y fechas; no incluye hojas de presupuesto.</p></section><footer><span class="eyebrow">Marco de inversión</span><h2>Artículo 34 · Ley 108-10</h2><p>Propuestas de inversión privada en producción cinematográfica, sujetas a los requisitos y aprobaciones aplicables del régimen de incentivos fiscales.</p><p>Agradecemos la disposición del Banco BHD para conocer estas iniciativas y explorar oportunidades de colaboración.</p><strong>Omar de la Cruz · Yvette Marichal</strong><br>Bahía Carey Films · República Dominicana</footer></main></body></html>
